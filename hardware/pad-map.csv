@@ -1,0 +1,7 @@
+Assembly position,Probe file ID,PCB pin,Function,Coil end,Top view X mm from left,Top view Y mm from top
+LED1,PAD1,1,Anode,1,35.41365,23.43201
+LED1,PAD2,2,Cathode,2,37.23281,24.48230
+LED2,PAD3,1,Anode,2,50.18681,23.43201
+LED2,PAD4,2,Cathode,1,48.36765,24.48230
+NFC,PAD5,1,Antenna contact,1,78.99523,29.29116
+NFC,PAD6,2,Antenna contact,2,78.99523,24.71916

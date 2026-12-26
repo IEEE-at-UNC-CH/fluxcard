@@ -1,0 +1,4 @@
+Reference,Quantity per card,Description,Package or dimensions,Selection notes
+PCB,1,Two-layer antenna PCB,85.6 x 54 x 1.0 mm FR-4,Select one fabrication ZIP
+LED1 LED2,2,Generic single-color SMD LED,0805 imperial (2012 metric),Two matching parts preferred. YLED0805RA is a CAD reference only. Check polarity and brightness on a sample
+PAD5 PAD6,1,NFC,Two 3 x 1.5 mm pads at 4.572 mm pitch,Generic NFC chip with two antenna contacts that fit the pads. We used one from AliExpress.
