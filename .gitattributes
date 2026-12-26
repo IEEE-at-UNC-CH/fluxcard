@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.epro binary
+*.zip binary
+*.png binary
+*.epcb text eol=lf
+*.svg text eol=lf
+*.jpg binary
+*.esch text eol=lf
+*.tel text eol=lf
+*.GBO binary
